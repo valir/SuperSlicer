@@ -11,7 +11,7 @@
                 "SLIC3R_STATIC": true,
                 "SLIC3R_GTK": "3",
                 "SLIC3R_ENC_CHECK": false,
-                "SLIC3R_PCH": true,
+                "SLIC3R_PCH": false,
                 "CMAKE_INSTALL_PREFIX": "${sourceDir}/build-default/dist",
                 "Slic3r_DEPS_PRESET": "default",
                 "Slic3r_DEPS_OUTPUT_QUIET": false

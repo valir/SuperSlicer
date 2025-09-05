@@ -23,7 +23,7 @@ set(NLopt_ERROR_REASON "")
 set(NLopt_DEFINITIONS  "")
 unset(NLopt_LIBS CACHE)
 
-set(NLopt_DIR $ENV{NLOPT})
+#set(NLopt_DIR $ENV{NLOPT})
 if(NOT NLopt_DIR)
 
 	set(NLopt_FOUND TRUE)
@@ -64,19 +64,19 @@ else()
 
 	set(NLopt_FOUND TRUE)
 
-	set(NLopt_INCLUDE_DIR "${NLopt_DIR}/include")
+	set(NLopt_INCLUDE_DIR "${NLopt_DIR}/../../../include")
 	if(NOT EXISTS "${NLopt_INCLUDE_DIR}")
 		set(NLopt_FOUND FALSE)
 		set(NLopt_ERROR_REASON "${NLopt_ERROR_REASON} Directory '${NLopt_INCLUDE_DIR}' does not exist.")
 	endif()
 
-	set(NLopt_LIBRARY_DIR "${NLopt_DIR}/lib")
+	set(NLopt_LIBRARY_DIR "${NLopt_DIR}/../../../lib")
 	if(NOT EXISTS "${NLopt_LIBRARY_DIR}")
 		set(NLopt_FOUND FALSE)
 		set(NLopt_ERROR_REASON "${NLopt_ERROR_REASON} Directory '${NLopt_LIBRARY_DIR}' does not exist.")
 	endif()
 
-	set(_NLopt_LIB_NAMES "nlopt_cxx")
+	set(_NLopt_LIB_NAMES "nlopt")
 	find_library(NLopt_LIBS
 		NAMES ${_NLopt_LIB_NAMES}
 		PATHS ${NLopt_LIBRARY_DIR}
